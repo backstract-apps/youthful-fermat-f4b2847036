@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: youthful-fermat-f4b2847036-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: youthful-fermat-f4b2847036
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
